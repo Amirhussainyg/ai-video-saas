@@ -24,7 +24,7 @@ Built step by step as a cloud/DevOps portfolio project on AWS.
 ## Roadmap
 
 - [x] Stage 0: Repository and README
-- [ ] Stage 1: Local app (FastAPI)
+- [x] Stage 1: Local app (FastAPI)
 - [ ] Stage 2: Dockerfile
 - [ ] Stage 3: S3 and ECR
 - [ ] Stage 4: Infrastructure with Terraform
